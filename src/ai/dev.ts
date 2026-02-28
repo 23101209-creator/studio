@@ -1,1 +1,5 @@
-// Flows will be imported for their side effects in this file.
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/purchase-optimization-tip-generation.ts';
+import '@/ai/flows/optimal-gaming-mouse-plan-generation.ts';
